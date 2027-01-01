@@ -40,7 +40,7 @@ router.get('/', ah(async (_req, res) => {
   res.json(rows);
 }));
 
-// GET /api/customers/search?q=ravi — search by name or phone
+// GET /api/customers/search?q=anmisha — search by name or phone
 router.get('/search', ah(async (req, res) => {
   const q = `%${req.query.q || ''}%`;
   const [rows] = await pool.query(

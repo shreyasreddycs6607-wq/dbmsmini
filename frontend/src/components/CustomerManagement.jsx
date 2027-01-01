@@ -65,7 +65,7 @@ export default function CustomerManagement() {
             <div>
               <label className="block text-xs font-medium text-gray-600 mb-1">Full Name *</label>
               <input className="input" value={form.full_name} onChange={set('full_name')}
-                placeholder="e.g. Ravi Kumar" required />
+                placeholder="e.g. Anmisha Reddy" required />
             </div>
             <div>
               <label className="block text-xs font-medium text-gray-600 mb-1">Role *</label>

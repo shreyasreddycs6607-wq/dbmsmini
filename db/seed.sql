@@ -49,7 +49,7 @@ INSERT INTO Menu_Item (item_name, category_id, price, stock_qty, is_available) V
 
 -- ── Customers ─────────────────────────────────────────────────
 INSERT INTO Customer (full_name, role, phone) VALUES
-('Ravi Kumar',        'Student', '9876543210'),
+('Anmisha Reddy',     'Student', '9876543210'),
 ('Priya Sharma',      'Student', '9876543211'),
 ('Arjun Nair',        'Student', '9876543212'),
 ('Sneha Reddy',       'Student', '9876543213'),
@@ -71,7 +71,7 @@ INSERT INTO Customer (full_name, role, phone) VALUES
 --        deduct stock_qty, and accumulate total_amount.
 -- =============================================================
 
--- ── Order 1 (Ravi Kumar, Completed + Paid) ───────────────────
+-- ── Order 1 (Anmisha Reddy, Completed + Paid) ───────────────────
 INSERT INTO Orders (customer_id, order_date, status)
     VALUES (1, '2026-12-01 09:15:00', 'Completed');
 INSERT INTO Order_Item (order_id, item_id, quantity) VALUES (1, 1, 2);  -- 2× Masala Dosa
@@ -173,7 +173,7 @@ INSERT INTO Order_Item (order_id, item_id, quantity) VALUES (12, 25, 1); -- Khee
 INSERT INTO Payment (order_id, payment_method, amount_paid, payment_status, paid_at)
     VALUES (12, 'Card', (SELECT total_amount FROM Orders WHERE order_id=12), 'Paid', '2026-12-05 12:30:00');
 
--- ── Order 13 (Ravi Kumar again, Completed + Paid) ─────────────
+-- ── Order 13 (Anmisha Reddy again, Completed + Paid) ─────────────
 INSERT INTO Orders (customer_id, order_date, status)
     VALUES (1, '2026-12-05 15:00:00', 'Completed');
 INSERT INTO Order_Item (order_id, item_id, quantity) VALUES (13, 8, 2);  -- 2× Aloo Tikki
